@@ -17,7 +17,7 @@
 
   <br/>
 
-  <img src="https://img.shields.io/badge/◈_SYSTEM-ONLINE-0B1220?style=for-the-badge&labelColor=0D9488" alt="System online" />
+  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-0B1220?style=for-the-badge&labelColor=0D9488" alt="System online" />
   <img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-0B1220?style=for-the-badge&labelColor=0891B2" alt="AI focus" />
   <img src="https://img.shields.io/badge/MODE-CREATIVE_BUILD-0B1220?style=for-the-badge&labelColor=334155" alt="Creative build" />
 
@@ -26,6 +26,58 @@
   [![GitHub](https://img.shields.io/badge/GITHUB-alok2032-111827?style=for-the-badge&logo=github)](https://github.com/alok2032)
   [![Repositories](https://img.shields.io/badge/EXPLORE-PROJECTS-0D9488?style=for-the-badge&logo=github)](https://github.com/alok2032?tab=repositories)
   [![Profile views](https://komarev.com/ghpvc/?username=alok2032&style=for-the-badge&color=0D9488&label=VISITORS)](https://github.com/alok2032)
+
+</div>
+
+---
+
+## ◈ 01 — ABOUT ME
+
+<table>
+  <tr>
+    <td width="48%" valign="middle">
+
+### 👋 Hello, I'm Alok
+
+<sub> DREAM · LEARN · BUILD · IMPROVE </sub>
+
+**BCA Student · Aspiring AI Engineer**
+
+- 🎓 BCA Student
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 💻 Learning Python, C and Web Development
+- 🚀 Building skills for a future in AI Engineering
+- 🧠 Interested in creative technology and intelligent applications
+
+<br/>
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/LEARN-BUILD-0B1220?style=for-the-badge&labelColor=0D9488" />
+  <img src="https://img.shields.io/badge/IMPROVE-REPEAT-0B1220?style=for-the-badge&labelColor=0891B2" />
+
+</div>
+
+    </td>
+    <td width="52%" align="center" valign="middle">
+
+  <img src="https://raw.githubusercontent.com/alok2032/Hxni786/main/assets/hero/hero-hacker.webp" width="100%" alt="Cinematic AI developer workstation artwork" />
+
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/FOCUSING_ON-AI%20%2F%20ML-0B1220?style=for-the-badge&logo=brain&logoColor=45E6C4" />
+  <img src="https://img.shields.io/badge/PYTHON-LEARNING-0B1220?style=for-the-badge&logo=python&logoColor=FFD43B" />
+  <img src="https://img.shields.io/badge/C-PROGRAMMING-0B1220?style=for-the-badge&logo=c&logoColor=A8B9CC" />
+  <img src="https://img.shields.io/badge/DSA-PRACTICE-0B1220?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/WEB-DEV-0B1220?style=for-the-badge&logo=googlechrome&logoColor=06B6D4" />
+
+  <br/><br/>
+
+  <i>“Better Code. Bigger Dreams.”</i>
 
 </div>
 
@@ -41,33 +93,11 @@
 
 </div>
 
-## ◈ 01 — ABOUT THE CREATOR
-
-<table>
-  <tr>
-    <td width="58%" valign="top">
-
-**Alok Chandra Bhat**
-
-Developer and technology enthusiast exploring the intersection of AI, software and creative digital experiences.
-
-- Building AI-powered and Android application ideas.
-- Exploring modern development tools and technologies.
-- Focused on clean interfaces and useful user experiences.
-- Learning through experimentation and hands-on projects.
-
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/alok2032/Hxni786/main/assets/identity/identity-card.svg" width="100%" alt="Futuristic identity card" />
-    </td>
-  </tr>
-</table>
-
 ## ◈ 02 — TECHNOLOGY MATRIX
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=python,java,kotlin,js,ts,html,css,react,nodejs,androidstudio,git,github,vscode&theme=dark&perline=7" alt="Technology and tools" />
+  <img src="https://skillicons.dev/icons?i=python,c,java,kotlin,js,ts,html,css,react,nodejs,androidstudio,git,github,vscode&theme=dark&perline=7" alt="Technology and tools" />
 
   <br/><br/>
 
